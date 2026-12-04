@@ -4,6 +4,7 @@
   "data": {
     "apiMap": {
       "直连 [推荐]": "https://z.changjinglu.club",
+      "直连 [实验]": "https://api-lisa.changjinglu.club",
       "香港": "https://api-hk.changjinglu.club",
       "日本": "https://api-jp.changjinglu.club",
       "新加坡 [备选]": "https://api-sg.changjinglu.club",
